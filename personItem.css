@@ -1,0 +1,133 @@
+h3{
+    text-align: center;
+	color: white;
+}
+.container {
+	display: flex;
+	flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;  /* Spacing between buttons */
+	align-items: center;
+}
+
+.big {
+	background-color:  #5b5a5a49;
+	color: white;
+    width: 300px;  /* Fixed width */
+    height: 700px; /* Fixed height */
+	position: relative;
+	padding: 20px 40px;
+	border: none;
+	border-radius: 10px;
+	cursor: pointer;
+	font-size: 24px;
+	font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 5%;
+}
+
+.big:hover {
+	background-color:  #8a8a8a49;
+}
+
+.big img.icon {
+	width: 200px;
+	height: 200px;
+	margin: 10px;
+	vertical-align: middle;
+}
+
+.big-button p {
+	margin: 0;
+	font-size: 24px;
+	vertical-align: middle;
+}
+
+.big .links {
+    margin-top: 10px; /* Space between the button text and links */
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Space between links */
+}
+
+.big .links a {
+    color: white;
+    text-decoration: none;
+    background-color: #333;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.big .links a:hover {
+    background-color: #555;
+}
+
+.big:hover {
+    background-color: #8a8a8a49;
+}
+
+
+
+.containerr2 {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* Four columns */
+    gap: 20px; /* Spacing between buttons */
+    justify-items: center; /* Center align items horizontally */
+    align-items: center; /* Center align items vertically */
+    padding: 20px; /* Optional padding around the grid */
+}
+
+.Bigg {
+    background-color: #5b5a5a49;
+    color: white;
+    width: 400px; /* Fixed width */
+    height: 600px; /* Fixed height */
+    position: relative;
+    padding: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-decoration: none; /* Ensure the links look like buttons */
+}
+
+.Bigg:hover {
+    background-color: #8a8a8a49;
+}
+
+.Bigg img.icon {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 10px; /* Spacing between icon and text */
+}
+
+.Bigg .links {
+    margin-top: 10px; /* Space between the button text and links */
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Space between links */
+}
+
+.Bigg .links a {
+    color: white;
+    text-decoration: none;
+    background-color: #333;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.Bigg .links a:hover {
+    background-color: #555;
+}

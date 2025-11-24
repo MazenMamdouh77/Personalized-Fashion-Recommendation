@@ -1,0 +1,64 @@
+.myVideo{
+  position: fixed;
+  min-width: 100%; 
+  min-height: 100%;
+  background-size: cover;
+  background-position: center center;
+}
+.img{
+  background-image: url("img.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 100%;
+}
+.form{
+  backdrop-filter: blur(30px);
+  width: 30%;
+  border-radius: 30px;
+  margin-left: 35%;
+  margin-top: 150px;
+  margin-bottom: 100px;
+  box-shadow: 10px 5px 5px rgb(242, 242, 236);
+}
+.h5{
+  text-align: center;
+  padding-top: 20px;
+  color: white;
+  font:bold;
+  font-size: 100px;
+  margin-bottom: 8%;
+  text-shadow: 10px 10px 10px 1px orange;
+}
+.button{
+  width: 40%;
+  height: 70px;
+  font-size: 25px;
+  margin-top: 10%;
+  margin-left: 30%;
+  background-color: white ;
+  padding: 10px 20px;
+  border-radius: 50px;
+  border: none;
+  color: black;
+}
+.button:hover {
+	transform: scale(1.1);	
+}
+.input{
+  font-size: x-large;
+  margin-left: 10%;
+  margin-top: 5%;
+  width: 80%;
+  height: 70px;
+  padding: 10px;
+  border: none;
+  border-radius: 3px;
+}
+.pp{
+  color: antiquewhite;
+  padding-bottom: 50px;
+  font:  bold;
+  font-size: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+}

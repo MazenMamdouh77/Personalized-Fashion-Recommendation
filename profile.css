@@ -1,0 +1,312 @@
+.budy{
+  background-color: black;
+  background-size: cover;
+  background-position: center center;
+}
+.f{
+  font-size:x-large;
+}
+.C{
+  backdrop-filter: blur(30px);
+  background-color:rgba(0, 0, 0, 0);
+  border-radius: 30px;
+  width: 30%;
+  text-align: center;
+  height: 100%;
+  margin-left: 0%;
+}
+.upload{
+  position: relative;
+  backdrop-filter: blur(30px);
+  background-color:rgba(0, 0, 0, 0);
+  width: 65%;
+  border-color: #000;
+  border-radius: 20px;
+  height: 100%;
+}
+.bton{
+  background-color:#5b5a5a49;
+  color: white;
+  border: 2px;
+  border-radius: 5px;
+  height: 130px;
+  width: 90%;
+  font-size:35px;
+  font-weight: bold;
+  margin-top: 120px;
+}
+.bton:hover {
+	transform: scale(1.01);	
+}
+.upbton:hover {
+	transform: scale(1.02);	
+}
+.Ctext{
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  font-size:x-large;
+}
+.cont {
+  display: flex;
+  justify-content: space-between; /* Adjusts the space between the items */
+  align-items: center; /* Aligns items vertically in the center */
+  height: 85vh;
+}
+.bord{
+  margin-left: 25%;
+  width: 100%;
+}
+.choose{
+  width: 15%;
+}
+.frame{
+  width: 200px;
+  height: 230px;
+}
+.savebtn{
+  background-color: #f2dff2;
+  color: #4c2e4ccf;
+  height: 80px;
+  width: 200px;
+  border: 2px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 25px;
+}
+.savebtn:hover {
+	transform: scale(1.1);	
+}
+.uploadbtn{
+  background-color: #f2dff2;
+  color: #4c2e4ccf;
+  height: 80px;
+  width: 200px;
+  border: 2px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 25px;
+}
+.uploadbtn:hover {
+	transform: scale(1.1);	
+}
+.box1, .box2 {
+  margin: 10px; /* Optional: adds space around the boxes */
+  padding: 20px;
+  border: 1px solid  rgba(0, 0, 0, 0);/* Optional: adds a border to see the box boundaries */
+}
+.button-group {
+  display: flex;
+  gap: 10px; /* Adjust the gap as needed */
+}
+.customize{
+  text-align: center;
+  color: white;
+  font-weight: bold;
+  font-size: xx-large;
+}
+/* Slideshow container */
+.slideshow-container {
+  justify-content: center;
+  align-items: center;
+  max-width: 100%;
+  position: relative;
+}
+
+.each-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* Slides */
+.each-slide img {
+  justify-content: center;
+  align-items: center;
+  width: 618px;
+  height: 800px;
+}
+
+/* Delete button */
+.delete-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.delete-btn:hover {
+  background-color: #ca2722;
+}
+.center{
+  text-align: center;
+}
+.click{
+  background-color:#5b5a5a49;
+  color: white;
+  width: 20%;
+  height: 80px;
+  font-weight: bold;
+  font-size: 30px;
+  border-radius: 30px;
+  border: 2px;
+}
+.photo{
+  margin-top: 0%;
+}
+
+
+.bg{
+  background-color:#5b5a5a49;
+  color: white;
+  border: 2px;
+  border-radius: 5px;
+  height: 130px;
+  width: 90%;
+  font-size:35px;
+  font-weight: bold;
+  margin-top: 120px;
+}
+.bg:hover {
+	transform: scale(1.01);	
+}
+.bg .links {
+  margin-top: 10px; /* Space between the button text and links */
+  display: flex;
+  gap: 10px; /* Space between links */
+}
+
+.bg .links a {
+  color: white;
+  text-decoration: none;
+  background-color: #333;
+  padding: 5px 10px;
+  border-radius: 5px;
+  text-align: center;
+  width: 350px;
+  margin-left: 35px;
+}
+
+.bg .links a:hover {
+  background-color: #555;
+}
+
+
+
+/*
+
+/************************************************************************************************************/
+
+
+
+
+/*.profile-main{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.images{
+    height: 20em;
+}
+
+.card {
+  position: relative;
+}
+
+.c{
+  width: 500px;
+}
+
+.CT{
+  font-size: 20px;
+  font-weight: bolder;
+}
+
+.Ctext{
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+}
+.delete-button {
+  position: absolute;
+  top: 5%;
+  right: 3%;
+  display: none; 
+}
+
+
+.card:hover .delete-button {
+  display: block; 
+}
+
+.bg-img{
+  position:absolute;
+  width: 100%;
+  height: 90%;
+  background-image: url(proimage.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.divv{
+  width: 100%;
+  height: 100%;
+  padding-top: 150px;
+  padding-bottom: 8%;
+}
+
+.label{
+  color: black ;
+  font:bolder bold;
+  font-size: 15px;
+
+}
+
+.up{
+  align-items: center;
+  margin: auto;
+}
+
+.bton{
+  background-color:  rgb(243, 240, 182);
+  color: black;
+  border: 2px;
+  border-radius: 5px;
+  height: 50px;
+  width: 15%;
+}
+
+.delbtn{
+  background-color: rgb(88, 13, 95);
+  color: white;
+  border: 2px;
+  border-radius: 5px;
+  height: 50px;
+  width: 30%;
+}
+
+.bd{
+  width: 700px;
+}
+
+.cd{
+  border: 2px;
+  border-color: black;
+  border-radius: 8px;
+}
+
+.bgc{
+  background-color: rgb(241, 204, 156);
+  height: 100%;
+  padding-top: 100px;
+  padding-bottom: 30%;
+}
+
+*/
